@@ -57,7 +57,7 @@ export default function FinalCTA() {
     // rather than as a new colour arriving.
     <section
       id="start"
-      className="relative z-0 -mt-[22svh] overflow-hidden bg-[linear-gradient(180deg,rgba(20,12,10,0)_0%,#140c0a_15%,#140c0a_82%,#1c0819_93%,#24051f_100%)] pb-24 pt-[calc(1.5rem+22svh)] sm:pb-32 sm:pt-[calc(8rem+22svh)]"
+      className="relative z-0 -mt-[22svh] overflow-hidden bg-[linear-gradient(180deg,rgba(20,12,10,0)_0%,#140c0a_15%,#140c0a_82%,#1c0819_93%,#24051f_100%)] pb-24 pt-[calc(1.5rem+22svh)] sm:pb-32 sm:pt-[calc(1.5rem+22svh)]"
     >
       {/* ---------------------------------------------------- the depth --
           A bloom behind the headline that falls off to nothing, in the BRANCH's

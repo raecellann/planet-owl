@@ -393,7 +393,7 @@ export default function TopSecrets() {
   return (
     <section
       id="top-secrets"
-      className="relative overflow-hidden bg-[linear-gradient(180deg,rgba(20,12,10,0)_0%,#140c0a_5%,#110701_12%,#110701_90%,#140c0a_100%)] pb-2 pt-[clamp(5rem,9vw,8rem)] sm:pb-32"
+      className="relative overflow-hidden bg-[linear-gradient(180deg,rgba(20,12,10,0)_0%,#140c0a_5%,#110701_12%,#110701_90%,#140c0a_100%)] pb-2 pt-[clamp(5rem,9vw,8rem)] sm:pb-10"
     >
       {/* The heading is now the composed render from Figma (Group 2087325445.png)
           which has the text baked in with the vine wrapping around it.
